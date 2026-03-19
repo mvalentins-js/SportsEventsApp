@@ -7,7 +7,17 @@
 
 import Foundation
 
-final class NetworkManager {
+enum APIError: Error {
+    case invalidURL
+    case requestFailed
+    case decodingFailed
+}
+
+protocol NetworkManagerProtocol {
+    func fetch<T: Decodable>(_ type: T.Type, from urlString: String) async throws -> T
+}
+
+final class NetworkManager: NetworkManagerProtocol {
     
     static let shared = NetworkManager()
     

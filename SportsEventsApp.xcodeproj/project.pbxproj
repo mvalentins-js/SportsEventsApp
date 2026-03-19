@@ -11,6 +11,11 @@
 		A2A5AA6E2F6C2B3900837B81 /* PaddedLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA6D2F6C2B3900837B81 /* PaddedLabel.swift */; };
 		A2A5AA722F6C2DBB00837B81 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA712F6C2DBB00837B81 /* NetworkManager.swift */; };
 		A2A5AA762F6C2E4B00837B81 /* SportsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA752F6C2E4B00837B81 /* SportsService.swift */; };
+		A2CE01D72F6C4FF200B1715B /* FavoritesServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CE01D12F6C4F5700B1715B /* FavoritesServiceTests.swift */; };
+		A2CE01D82F6C4FF800B1715B /* SportsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CE01D62F6C4F5700B1715B /* SportsViewModelTests.swift */; };
+		A2CE01DB2F6C504B00B1715B /* SportsServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CE01DA2F6C504B00B1715B /* SportsServiceTests.swift */; };
+		A2CE01DC2F6C508D00B1715B /* MockFavoritesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CE01D22F6C4F5700B1715B /* MockFavoritesService.swift */; };
+		A2CE01DD2F6C509100B1715B /* MockSportsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CE01D32F6C4F5700B1715B /* MockSportsService.swift */; };
 		B00100000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000001 /* AppDelegate.swift */; };
 		B00100000000000000000002 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000002 /* Coordinator.swift */; };
 		B00100000000000000000003 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000003 /* Event.swift */; };
@@ -24,11 +29,27 @@
 		B0010000000000000000000C /* FavoritesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000000C /* FavoritesService.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		A2A5AA802F6C41D300837B81 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = P00100000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00100000000000000000001;
+			remoteInfo = SportsEventsApp;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		A2A5AA6B2F6BFCCF00837B81 /* UIColor+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Hex.swift"; sourceTree = "<group>"; };
 		A2A5AA6D2F6C2B3900837B81 /* PaddedLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddedLabel.swift; sourceTree = "<group>"; };
 		A2A5AA712F6C2DBB00837B81 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
 		A2A5AA752F6C2E4B00837B81 /* SportsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsService.swift; sourceTree = "<group>"; };
+		A2A5AA7C2F6C41D300837B81 /* SportsEventsAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SportsEventsAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2CE01D12F6C4F5700B1715B /* FavoritesServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesServiceTests.swift; sourceTree = "<group>"; };
+		A2CE01D22F6C4F5700B1715B /* MockFavoritesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockFavoritesService.swift; sourceTree = "<group>"; };
+		A2CE01D32F6C4F5700B1715B /* MockSportsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockSportsService.swift; sourceTree = "<group>"; };
+		A2CE01D62F6C4F5700B1715B /* SportsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsViewModelTests.swift; sourceTree = "<group>"; };
+		A2CE01DA2F6C504B00B1715B /* SportsServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsServiceTests.swift; sourceTree = "<group>"; };
 		F00100000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		F00100000000000000000002 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
 		F00100000000000000000003 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
@@ -44,6 +65,13 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A2A5AA792F6C41D300837B81 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E00100000000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -68,6 +96,26 @@
 				A2A5AA752F6C2E4B00837B81 /* SportsService.swift */,
 			);
 			path = SportsService;
+			sourceTree = "<group>";
+		};
+		A2A5AA8C2F6C4BCD00837B81 /* SportsEventsAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				A2CE01D42F6C4F5700B1715B /* Mocks */,
+				A2CE01D62F6C4F5700B1715B /* SportsViewModelTests.swift */,
+				A2CE01DA2F6C504B00B1715B /* SportsServiceTests.swift */,
+				A2CE01D12F6C4F5700B1715B /* FavoritesServiceTests.swift */,
+			);
+			path = SportsEventsAppTests;
+			sourceTree = "<group>";
+		};
+		A2CE01D42F6C4F5700B1715B /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				A2CE01D22F6C4F5700B1715B /* MockFavoritesService.swift */,
+				A2CE01D32F6C4F5700B1715B /* MockSportsService.swift */,
+			);
+			path = Mocks;
 			sourceTree = "<group>";
 		};
 		G00100000000000000000001 /* App */ = {
@@ -165,6 +213,7 @@
 			isa = PBXGroup;
 			children = (
 				F0010000000000000000000D /* SportsEventsApp.app */,
+				A2A5AA7C2F6C41D300837B81 /* SportsEventsAppTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -174,15 +223,36 @@
 			children = (
 				G00100000000000000000001 /* App */,
 				G00100000000000000000002 /* Core */,
-				G00100000000000000000006 /* Features */,
-				G00100000000000000000010 /* Products */,
 				G0010000000000000000000E /* Services */,
+				G00100000000000000000006 /* Features */,
+				A2A5AA8C2F6C4BCD00837B81 /* SportsEventsAppTests */,
+				G00100000000000000000010 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A2A5AA7B2F6C41D300837B81 /* SportsEventsAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2A5AA822F6C41D300837B81 /* Build configuration list for PBXNativeTarget "SportsEventsAppTests" */;
+			buildPhases = (
+				A2A5AA782F6C41D300837B81 /* Sources */,
+				A2A5AA792F6C41D300837B81 /* Frameworks */,
+				A2A5AA7A2F6C41D300837B81 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A2A5AA812F6C41D300837B81 /* PBXTargetDependency */,
+			);
+			name = SportsEventsAppTests;
+			packageProductDependencies = (
+			);
+			productName = SportsEventsAppTests;
+			productReference = A2A5AA7C2F6C41D300837B81 /* SportsEventsAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		T00100000000000000000001 /* SportsEventsApp */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = L00100000000000000000002 /* Build configuration list for PBXNativeTarget "SportsEventsApp" */;
@@ -207,8 +277,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
+				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A2A5AA7B2F6C41D300837B81 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = T00100000000000000000001;
+					};
+				};
 			};
 			buildConfigurationList = L00100000000000000000001 /* Build configuration list for PBXProject "SportsEventsApp" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -224,11 +300,19 @@
 			projectRoot = "";
 			targets = (
 				T00100000000000000000001 /* SportsEventsApp */,
+				A2A5AA7B2F6C41D300837B81 /* SportsEventsAppTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A2A5AA7A2F6C41D300837B81 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		R00100000000000000000001 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -239,6 +323,18 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A2A5AA782F6C41D300837B81 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2CE01D72F6C4FF200B1715B /* FavoritesServiceTests.swift in Sources */,
+				A2CE01D82F6C4FF800B1715B /* SportsViewModelTests.swift in Sources */,
+				A2CE01DB2F6C504B00B1715B /* SportsServiceTests.swift in Sources */,
+				A2CE01DD2F6C509100B1715B /* MockSportsService.swift in Sources */,
+				A2CE01DC2F6C508D00B1715B /* MockFavoritesService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		S00100000000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -263,7 +359,62 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A2A5AA812F6C41D300837B81 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T00100000000000000000001 /* SportsEventsApp */;
+			targetProxy = A2A5AA802F6C41D300837B81 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		A2A5AA832F6C41D300837B81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 62WNY385RS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.monika.sf-users.SportsEventsAppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SportsEventsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SportsEventsApp";
+			};
+			name = Debug;
+		};
+		A2A5AA842F6C41D300837B81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 62WNY385RS;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.monika.sf-users.SportsEventsAppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SportsEventsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SportsEventsApp";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		C00100000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -451,6 +602,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A2A5AA822F6C41D300837B81 /* Build configuration list for PBXNativeTarget "SportsEventsAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A5AA832F6C41D300837B81 /* Debug */,
+				A2A5AA842F6C41D300837B81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		L00100000000000000000001 /* Build configuration list for PBXProject "SportsEventsApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

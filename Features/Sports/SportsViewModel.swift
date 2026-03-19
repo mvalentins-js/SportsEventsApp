@@ -57,7 +57,7 @@ final class SportsViewModel: SportsViewModelProtocol {
         countdownTimer?.invalidate()
     }
     
-    func load() {
+    func load() async {
         loadTask = Task { @MainActor in
             await loadSports()
         }
