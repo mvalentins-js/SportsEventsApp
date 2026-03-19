@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A2A5AA6C2F6BFCCF00837B81 /* UIColor+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA6B2F6BFCCF00837B81 /* UIColor+Hex.swift */; };
+		A2A5AA6E2F6C2B3900837B81 /* PaddedLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA6D2F6C2B3900837B81 /* PaddedLabel.swift */; };
+		A2A5AA722F6C2DBB00837B81 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA712F6C2DBB00837B81 /* NetworkManager.swift */; };
+		A2A5AA762F6C2E4B00837B81 /* SportsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A5AA752F6C2E4B00837B81 /* SportsService.swift */; };
+		B00100000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000001 /* AppDelegate.swift */; };
+		B00100000000000000000002 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000002 /* Coordinator.swift */; };
+		B00100000000000000000003 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000003 /* Event.swift */; };
+		B00100000000000000000004 /* Sport.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000004 /* Sport.swift */; };
+		B00100000000000000000005 /* Date+Countdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000005 /* Date+Countdown.swift */; };
+		B00100000000000000000007 /* EventCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000007 /* EventCell.swift */; };
+		B00100000000000000000008 /* SportCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000008 /* SportCell.swift */; };
+		B00100000000000000000009 /* SportsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00100000000000000000009 /* SportsCoordinator.swift */; };
+		B0010000000000000000000A /* SportsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000000A /* SportsViewController.swift */; };
+		B0010000000000000000000B /* SportsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000000B /* SportsViewModel.swift */; };
+		B0010000000000000000000C /* FavoritesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0010000000000000000000C /* FavoritesService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2A5AA6B2F6BFCCF00837B81 /* UIColor+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Hex.swift"; sourceTree = "<group>"; };
+		A2A5AA6D2F6C2B3900837B81 /* PaddedLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaddedLabel.swift; sourceTree = "<group>"; };
+		A2A5AA712F6C2DBB00837B81 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		A2A5AA752F6C2E4B00837B81 /* SportsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsService.swift; sourceTree = "<group>"; };
+		F00100000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F00100000000000000000002 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
+		F00100000000000000000003 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		F00100000000000000000004 /* Sport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sport.swift; sourceTree = "<group>"; };
+		F00100000000000000000005 /* Date+Countdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Countdown.swift"; sourceTree = "<group>"; };
+		F00100000000000000000007 /* EventCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCell.swift; sourceTree = "<group>"; };
+		F00100000000000000000008 /* SportCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportCell.swift; sourceTree = "<group>"; };
+		F00100000000000000000009 /* SportsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsCoordinator.swift; sourceTree = "<group>"; };
+		F0010000000000000000000A /* SportsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsViewController.swift; sourceTree = "<group>"; };
+		F0010000000000000000000B /* SportsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportsViewModel.swift; sourceTree = "<group>"; };
+		F0010000000000000000000C /* FavoritesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesService.swift; sourceTree = "<group>"; };
+		F0010000000000000000000D /* SportsEventsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SportsEventsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00100000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A2A5AA702F6C2D5300837B81 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				A2A5AA712F6C2DBB00837B81 /* NetworkManager.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		A2A5AA772F6C405100837B81 /* SportsService */ = {
+			isa = PBXGroup;
+			children = (
+				A2A5AA752F6C2E4B00837B81 /* SportsService.swift */,
+			);
+			path = SportsService;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000000001 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000002 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A2A5AA702F6C2D5300837B81 /* Networking */,
+				G00100000000000000000003 /* Coordination */,
+				G00100000000000000000004 /* Models */,
+				G00100000000000000000005 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000003 /* Coordination */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000000002 /* Coordinator.swift */,
+			);
+			path = Coordination;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000000003 /* Event.swift */,
+				F00100000000000000000004 /* Sport.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000005 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000000005 /* Date+Countdown.swift */,
+				A2A5AA6B2F6BFCCF00837B81 /* UIColor+Hex.swift */,
+				A2A5AA6D2F6C2B3900837B81 /* PaddedLabel.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000006 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000000007 /* Sports */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000007 /* Sports */ = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000000008 /* Cells */,
+				F0010000000000000000000A /* SportsViewController.swift */,
+				F0010000000000000000000B /* SportsViewModel.swift */,
+				F00100000000000000000009 /* SportsCoordinator.swift */,
+			);
+			path = Sports;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000008 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				F00100000000000000000007 /* EventCell.swift */,
+				F00100000000000000000008 /* SportCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		G0010000000000000000000E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A2A5AA772F6C405100837B81 /* SportsService */,
+				G0010000000000000000000F /* FavoritesService */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G0010000000000000000000F /* FavoritesService */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000000C /* FavoritesService.swift */,
+			);
+			path = FavoritesService;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F0010000000000000000000D /* SportsEventsApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00100000000000000000011 = {
+			isa = PBXGroup;
+			children = (
+				G00100000000000000000001 /* App */,
+				G00100000000000000000002 /* Core */,
+				G00100000000000000000006 /* Features */,
+				G00100000000000000000010 /* Products */,
+				G0010000000000000000000E /* Services */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00100000000000000000001 /* SportsEventsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00100000000000000000002 /* Build configuration list for PBXNativeTarget "SportsEventsApp" */;
+			buildPhases = (
+				S00100000000000000000001 /* Sources */,
+				E00100000000000000000001 /* Frameworks */,
+				R00100000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SportsEventsApp;
+			productName = SportsEventsApp;
+			productReference = F0010000000000000000000D /* SportsEventsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00100000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = L00100000000000000000001 /* Build configuration list for PBXProject "SportsEventsApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00100000000000000000011;
+			productRefGroup = G00100000000000000000010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00100000000000000000001 /* SportsEventsApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00100000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00100000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00100000000000000000001 /* AppDelegate.swift in Sources */,
+				B00100000000000000000002 /* Coordinator.swift in Sources */,
+				B00100000000000000000003 /* Event.swift in Sources */,
+				A2A5AA6E2F6C2B3900837B81 /* PaddedLabel.swift in Sources */,
+				B00100000000000000000004 /* Sport.swift in Sources */,
+				B00100000000000000000005 /* Date+Countdown.swift in Sources */,
+				A2A5AA762F6C2E4B00837B81 /* SportsService.swift in Sources */,
+				B00100000000000000000007 /* EventCell.swift in Sources */,
+				B00100000000000000000008 /* SportCell.swift in Sources */,
+				B00100000000000000000009 /* SportsCoordinator.swift in Sources */,
+				A2A5AA6C2F6BFCCF00837B81 /* UIColor+Hex.swift in Sources */,
+				B0010000000000000000000A /* SportsViewController.swift in Sources */,
+				A2A5AA722F6C2DBB00837B81 /* NetworkManager.swift in Sources */,
+				B0010000000000000000000B /* SportsViewModel.swift in Sources */,
+				B0010000000000000000000C /* FavoritesService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C00100000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C00100000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = NO;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C00100000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 62WNY385RS;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sportsapptest.com;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C00100000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 62WNY385RS;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sportsapptest.com;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L00100000000000000000001 /* Build configuration list for PBXProject "SportsEventsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00100000000000000000001 /* Debug */,
+				C00100000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L00100000000000000000002 /* Build configuration list for PBXNativeTarget "SportsEventsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00100000000000000000003 /* Debug */,
+				C00100000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00100000000000000000001 /* Project object */;
+}
